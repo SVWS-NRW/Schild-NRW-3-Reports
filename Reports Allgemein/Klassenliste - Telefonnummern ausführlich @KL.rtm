@@ -4,7 +4,7 @@ object RepOrt: TppReport
   PrinterSetup.BinName = 'Default'
   PrinterSetup.DocumentName = 'Klassenliste - Telefonnummern ausf'#252'hrlich @KL.rtm'
   PrinterSetup.Duplex = dpNone
-  PrinterSetup.PaperName = 'A4'
+  PrinterSetup.PaperName = 'A4 210 x 297 mm'
   PrinterSetup.PrinterName = 'Default'
   PrinterSetup.SaveDeviceSettings = False
   PrinterSetup.mmMarginBottom = 15000
@@ -281,7 +281,7 @@ object RepOrt: TppReport
           PrinterSetup.BinName = 'Default'
           PrinterSetup.DocumentName = 'Klassenliste - Telefonnummern ausf'#252'hrlich @KL.rtm'
           PrinterSetup.Duplex = dpNone
-          PrinterSetup.PaperName = 'A4'
+          PrinterSetup.PaperName = 'A4 210 x 297 mm'
           PrinterSetup.PrinterName = 'Default'
           PrinterSetup.SaveDeviceSettings = False
           PrinterSetup.mmMarginBottom = 15000
@@ -573,6 +573,7 @@ object RepOrt: TppReport
       Border.BorderPositions = [bpLeft, bpTop, bpRight, bpBottom]
       Border.Color = 4605510
       Border.Visible = True
+      Border.Weight = 0.750000000000000000
       Border.mmPadding = 0
       mmBottomOffset = 0
       mmHeight = 6000
